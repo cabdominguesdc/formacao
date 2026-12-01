@@ -6,9 +6,11 @@ n8n
 www
 api
 dev
+shop
 test
 staging
 portal
+bank
 mail
 vpn
 remote
