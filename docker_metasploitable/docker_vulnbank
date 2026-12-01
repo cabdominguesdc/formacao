@@ -1,0 +1,1 @@
+docker run --name vulnbank -p 8081:80 -d vulnbank/vulnbank
